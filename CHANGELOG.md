@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.0](https://github.com/Okeanos/asdf-taplo/compare/v1.3.0...v1.4.0) (2026-12-24)
+
+
+### Features
+
+* pin actions ([f0e362b](https://github.com/Okeanos/asdf-taplo/commit/f0e362bdc3408446366672b967fd8409d3ad9ed2))
+
 ## [1.3.0](https://github.com/Okeanos/asdf-taplo/compare/v1.2.2...v1.3.0) (2026-05-15)
 
 
